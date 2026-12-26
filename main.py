@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = "Sorry I'm late - my bed filed a noise complaint against my alarm and won custody of me until nine."
+TEXT = "I'm late because my snooze button unionized, demanded nine more minutes, and honestly, it had some great points."
 
 
 def main() -> None:
